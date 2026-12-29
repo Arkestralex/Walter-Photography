@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Condiciones de uso y redistribución de las fotografías de Walter Photography.">
+  <meta name="theme-color" content="#111318">
+  <title>Licencia — Walter Photography</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    const saved = localStorage.getItem("wp-theme");
+    const preferred = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+    document.documentElement.dataset.theme = saved || preferred;
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="index.html"><span class="wordmark-mark">W<span>/</span>P</span><span class="wordmark-name">WALTER <b>PHOTOGRAPHY</b></span></a>
+    <nav class="main-nav" aria-label="Navegación principal"><a href="index.html#gallery">Galería</a><a href="index.html#about">Acerca de</a><a href="license.html" aria-current="page">Licencia</a></nav>
+    <a class="theme-toggle" href="index.html">← Inicio</a>
+  </header>
+  <main class="license-page">
+    <p class="eyebrow">DERECHOS DE AUTOR / CONDICIONES DE USO</p>
+    <h1>Compartir es<br><em>parte de la obra.</em></h1>
+    <p>Las fotografías originales publicadas en Walter Photography por Walter se ofrecen, salvo indicación expresa en contrario, bajo la licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0).</p>
+    <div class="license-callout">
+      <strong>CC BY 4.0 — Atribución 4.0 Internacional</strong>
+      <p>Podés compartir y adaptar el material para cualquier propósito, incluso comercial, siempre que cumplas las condiciones de atribución.</p>
+      <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">Leer el resumen oficial de la licencia ↗</a>
+    </div>
+    <h2>Qué permite esta licencia</h2>
+    <ul>
+      <li>Copiar y redistribuir las fotografías en cualquier medio o formato.</li>
+      <li>Adaptar, editar, transformar y crear a partir de las fotografías.</li>
+      <li>Utilizar las fotografías con fines comerciales o no comerciales.</li>
+    </ul>
+    <h2>Qué exige</h2>
+    <ul>
+      <li>Atribuir la autoría a Walter de una manera razonable.</li>
+      <li>Incluir un enlace a la licencia CC BY 4.0.</li>
+      <li>Indicar si se realizaron modificaciones, sin sugerir que el autor las respalda.</li>
+      <li>No imponer restricciones legales o tecnológicas adicionales que impidan a otras personas ejercer los derechos concedidos por la licencia.</li>
+    </ul>
+    <h2>Ejemplo de atribución</h2>
+    <div class="license-callout">
+      <p>Fotografía: «Título de la imagen», por Walter. Licencia CC BY 4.0. Se realizó un recorte de la imagen.</p>
+    </div>
+    <h2>Alcance y excepciones</h2>
+    <p>La licencia se aplica únicamente a las fotografías de las que Walter posee los derechos necesarios y que estén publicadas expresamente bajo CC BY 4.0. No concede derechos sobre marcas, logotipos, personas retratadas, obras de terceros ni otros elementos que puedan aparecer en una fotografía. Pueden existir derechos de terceros que deban analizarse por separado.</p>
+    <p>La licencia no significa que Walter renuncie a su autoría ni que transfiera la titularidad de sus derechos de autor. Los derechos morales que correspondan según la legislación aplicable no se sustituyen por este aviso.</p>
+    <p>Para conocer todos los términos jurídicos, consultá el <a href="https://creativecommons.org/licenses/by/4.0/legalcode.es" target="_blank" rel="noopener noreferrer">texto legal completo de CC BY 4.0</a>.</p>
+    <p class="eyebrow">© 2026 WALTER / ALGUNOS DERECHOS RESERVADOS</p>
+  </main>
+  <footer class="site-footer"><a class="footer-brand" href="index.html">WALTER <b>PHOTOGRAPHY</b></a><p>© <span id="year"></span> Walter.</p><div class="footer-links"><a href="index.html">Inicio</a><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></div></footer>
+  <script>document.querySelector("#year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

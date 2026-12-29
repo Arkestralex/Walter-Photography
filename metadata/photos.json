@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "default_license": "CC BY 4.0",
+  "photos": [
+    {
+      "id": "wp-0001",
+      "title": "Ejemplo: reemplazar por tu fotografía",
+      "description": "Este registro es una plantilla. Reemplazá los campos por los datos de una fotografía propia.",
+      "category": "urban",
+      "year": "2026",
+      "image": "",
+      "thumbnail": "",
+      "alt": "Descripción objetiva de la fotografía",
+      "location": "",
+      "camera": "",
+      "tags": [
+        "ejemplo",
+        "plantilla"
+      ],
+      "license": "CC BY 4.0"
+    }
+  ]
+}
